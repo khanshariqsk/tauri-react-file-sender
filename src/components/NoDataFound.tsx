@@ -1,4 +1,4 @@
-import { Icon as LucideIcon, LucideProps } from "lucide-react";
+import { LucideProps } from "lucide-react";
 
 interface NoDataFoundProps {
   message?: string;

@@ -4,7 +4,6 @@ import { useCheckAllServers } from "@/hooks/useCheckAllServers";
 import { SidebarHeader } from "./SidebarHeader";
 import { ServerToggleGroup } from "./ServerToggleGroup";
 import { ServerList } from "./ServerList";
-import { Search, X } from "lucide-react";
 import { NoDataFound } from "../NoDataFound";
 import { ServerOff } from "lucide-react";
 import { SearchInput } from "./SearchInput";
