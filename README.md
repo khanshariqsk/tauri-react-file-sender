@@ -94,7 +94,7 @@ Contributions are welcome! Please open issues or pull requests on GitHub.
 
 ## Contact
 
-Created and maintained by [Your Name](https://yourwebsite.com) – [your.email@example.com](mailto:your.email@example.com)
+Created and maintained by [Shariq Khan]() – [khanshariq7654@gmail.com](mailto:khanshariq7654@gmail.com)
 
 ---
 
